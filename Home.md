@@ -6,4 +6,4 @@ Technologies utilized:
 - Redux
 
 Helper technologies and libraries utilized: 
-- Filestack
+- [[Filestack|Filestack]]

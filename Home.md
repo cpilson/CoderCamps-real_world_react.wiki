@@ -9,4 +9,4 @@ Helper technologies and libraries utilized:
 - [[Filestack|Filestack]]
 
 Goofy Easter-Eggs and Features added:
-- [[Meow Mode|Feature-Meow_Mode]]
+- [[Meow Mode|Feature-Meow_Mode]] (see commit [[here|https://github.com/cpilson/real-world-react/commit/f907a2aa9d261ae04e284ef2990897e401d017ec]] )

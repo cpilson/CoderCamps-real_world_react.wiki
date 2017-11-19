@@ -8,5 +8,5 @@ Technologies utilized:
 Helper technologies and libraries utilized: 
 - [[Filestack|Filestack]]
 
-Goofy Easter-Egg Features added:
+Goofy Easter-Eggs and Features added:
 - [[Meow Mode|Feature-Meow_Mode]]

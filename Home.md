@@ -4,6 +4,8 @@
 - React
 - React Router
 - Redux
+- Sass (for the Meow Mode slider)
+- Webpack (for the loaders required to run Sass).
 
 ## Helper technologies and libraries utilized: 
 - [[Filestack|Filestack]] ([[commit|https://github.com/cpilson/real-world-react/commit/a7ccb26b379332a5abe96f6b746f69ccb1ce9057]])
@@ -11,7 +13,13 @@
 ## Features:
 - Reading individual articles ([[commit|https://github.com/cpilson/real-world-react/commit/c29752168bc90c102079eea0d89043b2be3af350]])
 - Editing of existing articles ([[commit|https://github.com/cpilson/real-world-react/commit/44b63e336136beb3f2b076a6b54223a13e3f7f35]])
-- Profile view ([[commit|https://github.com/cpilson/real-world-react/commit/fd89fc5afe93b206886c83bcd6385ecd25068676]])
+- Profile view ([[commit|https://github.com/cpilson/real-world-react/commit/fd89fc5afe93b206886c83bcd6385ecd25068676]], with a [[hotfix|https://github.com/cpilson/real-world-react/commit/1962dc9293bac3d0ed119f5384c39e86222010a8]] if you're into edge-cases)
+- Following other users ([[commit|https://github.com/cpilson/real-world-react/commit/383e14b10a8d4048d905090cdccb1d0895655cc7]])
+- Some UI elements to display edited `article`s in the `ArticleList` component ([[commit|https://github.com/cpilson/real-world-react/commit/496477d918f3e10113a31ad70864b68b980389b9]])
+- The ability to comment on other users' articles ([[commit|https://github.com/cpilson/real-world-react/commit/bd60957e430646d734010092927969afeab06f77]]), and the corresponding [[bugfix|https://github.com/cpilson/real-world-react/commit/d0c6de81c27cea8566a4c495203bd93dbd31dc86]].
+- Favoriting of articles (almost) ([[commit|https://github.com/cpilson/real-world-react/commit/e8c469799c13a4bfbeb09463c25593592240cf78]])
+
 
 ## Easter-Eggs:
-- [[Meow Mode|Feature-Meow_Mode]] ([[commit|https://github.com/cpilson/real-world-react/commit/f907a2aa9d261ae04e284ef2990897e401d017ec]] )
+- [[Meow Mode|Feature-Meow_Mode]] ([[commit|https://github.com/cpilson/real-world-react/commit/f907a2aa9d261ae04e284ef2990897e401d017ec]])
+- Slider-switch for same. Yes. Really. It's a fairly significant feature, that brings its own significant issues. But worth it.

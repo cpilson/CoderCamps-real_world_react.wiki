@@ -4,7 +4,7 @@
 - React
 - React Router
 - Redux
-- Sass (for the Meow Mode slider)
+- Sass (for the [[Meow Mode|Feature-Meow_Mode]] slider)
 - Webpack (for the loaders required to run Sass).
 
 ## Helper technologies and libraries utilized: 
@@ -18,6 +18,7 @@
 - Some UI elements to display edited `article`s in the `ArticleList` component ([[commit|https://github.com/cpilson/real-world-react/commit/496477d918f3e10113a31ad70864b68b980389b9]])
 - The ability to comment on other users' articles ([[commit|https://github.com/cpilson/real-world-react/commit/bd60957e430646d734010092927969afeab06f77]]), and the corresponding [[bugfix|https://github.com/cpilson/real-world-react/commit/d0c6de81c27cea8566a4c495203bd93dbd31dc86]].
 - Favoriting of articles (almost) ([[commit|https://github.com/cpilson/real-world-react/commit/e8c469799c13a4bfbeb09463c25593592240cf78]])
+- Comments have markdown support! ([[commit|https://github.com/cpilson/real-world-react/commit/15471ab9f5957a7549e0ec2d6d91bfa3638116c5]])
 
 
 ## Easter-Eggs:

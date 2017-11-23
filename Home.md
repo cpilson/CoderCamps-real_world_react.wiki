@@ -9,6 +9,8 @@
 
 ## Helper technologies and libraries utilized: 
 - [[Filestack|Filestack]] ([[commit|https://github.com/cpilson/real-world-react/commit/a7ccb26b379332a5abe96f6b746f69ccb1ce9057]])
+- [[react-toggle-button|https://github.com/gdowens/react-toggle-button]] for an improved [[MeowMode|Feature-Meow_Mode]]
+ experience ([[commit|https://github.com/cpilson/CoderCamps-real_world_react/commit/945b94e8386634a4ea5fdfe5a962ae0180f69ce4]]).
 
 ## Features:
 - Reading individual articles ([[commit|https://github.com/cpilson/real-world-react/commit/c29752168bc90c102079eea0d89043b2be3af350]])

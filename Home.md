@@ -1,6 +1,7 @@
 # Greetings. Welcome to the real-world-react wiki!
 
-Want to see it live? [Do so here!](https://cpilson-codercamps-real-world-react.stackblitz.io/) (Warning: extraordinarily low quota makes this slow and unreliable. Use only as a last resort.)
+Want to see it live? [Do so here!](https://cpilson-codercamps-real-world-react.stackblitz.io/) 
+(Warning: extraordinarily low quota makes this slow and unreliable. Use only as a last resort. Also, clear local cache first; this site behaves a bit strangely.)
 
 ## Technologies utilized: 
 - React

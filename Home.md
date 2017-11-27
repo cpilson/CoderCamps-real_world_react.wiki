@@ -5,11 +5,13 @@ Want to see it live? [Do so here!](https://cpilson-codercamps-real-world-react.s
 (NB: clear local cache first; that site behaves a bit strangely. It also takes a long time to initially build the bundle.)
 
 ## Technologies utilized: 
+- Build tool-chain: [ESLint](https://github.com/cpilson/CoderCamps-real_world_react/blob/00/.eslintrc), [Travis CI](https://github.com/cpilson/CoderCamps-real_world_react/blob/00/.travis.yml), NSP/Synk for vulnerability badges, CodeClimate for code coverage/maintainability badges.
+- Mocha (in testing phase)
 - React
 - React Router
 - Redux
-- Sass (for the [[Meow Mode|Feature-Meow_Mode]] slider)
-- Webpack (for the loaders required to run Sass).
+- ~~Sass (for the [[Meow Mode|Feature-Meow_Mode]] slider)~~
+- Webpack (implicit with `create-react-app`).
 
 ## Helper technologies and libraries utilized: 
 - [[Filestack|Filestack]] ([[commit|https://github.com/cpilson/real-world-react/commit/a7ccb26b379332a5abe96f6b746f69ccb1ce9057]])
@@ -29,4 +31,4 @@ Want to see it live? [Do so here!](https://cpilson-codercamps-real-world-react.s
 
 ## Easter-Eggs:
 - [[Meow Mode|Feature-Meow_Mode]] ([[commit|https://github.com/cpilson/real-world-react/commit/f907a2aa9d261ae04e284ef2990897e401d017ec]])
-- Slider-switch for same. Yes. Really. It's a fairly significant feature, that brings its own significant issues. But worth it.
+- Slider-switch for same. Yes. Really. It's a fairly significant feature, that brought its own significant issues. But worth it.

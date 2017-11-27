@@ -6,7 +6,7 @@ Want to see it live? [Do so here!](https://cpilson-codercamps-real-world-react.s
 
 ## Technologies utilized: 
 - Build tool-chain: [ESLint](https://github.com/cpilson/CoderCamps-real_world_react/blob/00/.eslintrc), [Travis CI](https://github.com/cpilson/CoderCamps-real_world_react/blob/00/.travis.yml), NSP/Synk for vulnerability badges, CodeClimate for code coverage/maintainability badges.
-- Mocha (in testing phase)
+- Mocha (in testing phase) (NB: if I decided to use Mocha, I'll have to `eject` this `create-react-app` created site first. The internal `test` script uses `Jest`.)
 - React
 - React Router
 - Redux
